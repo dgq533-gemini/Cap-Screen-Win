@@ -35,7 +35,7 @@
 
 1. 打开程序，选择倒计时秒数，点 **开始录制**
 2. 窗口隐藏，屏幕中央出现倒计时；倒计时结束后开始录制
-3. 按结束快捷键（默认 `Ctrl + Shift + R`）停止，程序窗口自动弹出并进入编辑器
+3. 按结束快捷键（默认 `Ctrl + Shift + Z`）停止，程序窗口自动弹出并进入编辑器
 4. 在右侧调整参数，拖动时间轴预览
 5. 选择比例和格式，点 **导出**
 
@@ -60,8 +60,8 @@
 要求：Windows 10/11、[Node.js](https://nodejs.org/) 18 或更高。
 
 ```bash
-git clone https://github.com/dgq533-gemini/studio-win.git
-cd studio-win
+git clone https://github.com/dgq533-gemini/Cap-Screen-Win.git
+cd Cap-Screen-Win
 npm install
 npm start
 ```
@@ -84,7 +84,7 @@ npm run dist
 
 成品在 `dist\AiFreeGensStudio-<版本>.exe`，是单文件便携版。
 
-也可以用 GitHub Actions 自动打包：推送形如 `v0.1.0` 的 tag，或在 Actions 页面手动运行 **Build Windows exe**，产物会作为 artifact 上传；推送 tag 时还会自动创建 Release。
+也可以用 GitHub Actions 自动打包：推送形如 `v1.0.0` 的 tag，或在 Actions 页面手动运行 **Build Windows exe**，产物会作为 artifact 上传；推送 tag 时还会自动创建 Release。
 
 ### 打包常见错误
 
@@ -106,7 +106,7 @@ npm run dist
 | 渲染与导出 | Canvas 合成背景、画面、光标；导出时用 `MediaRecorder` 录制画布，再交给 ffmpeg 转 MP4 / GIF |
 
 ```
-studio-win/
+Cap-Screen-Win/
 ├─ src/
 │  ├─ main.js        主进程：录制、倒计时、事件追踪、窗口监视、导出
 │  ├─ preload.js     渲染进程可调用的 IPC 接口
