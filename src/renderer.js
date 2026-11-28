@@ -23,7 +23,7 @@ api.onDone(({ file, meta: m }) => {
   openEditor(encodeURI('file:///' + file.replace(/\\/g, '/')), m);
 });
 api.onError(msg => { $('#rec').disabled = false; if (msg) toast(msg); });
-$('#cd').value = localStorage.getItem('cd') || '3';
+$('#cd').value = localStorage.getItem('cd') || '1';
 
 // ---------- 自定义快捷键 ----------
 let hotkey = localStorage.getItem('hotkey') || 'Control+Shift+Z';
