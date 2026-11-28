@@ -60,7 +60,7 @@
 要求：Windows 10/11、[Node.js](https://nodejs.org/) 18 或更高。
 
 ```bash
-git clone https://github.com/<你的用户名>/studio-win.git
+git clone https://github.com/dgq533-gemini/studio-win.git
 cd studio-win
 npm install
 npm start
