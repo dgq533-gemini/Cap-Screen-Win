@@ -180,7 +180,7 @@ function draw() {
     if (p < 0 || p > 1) continue;
     const [px, py] = map(c.x, c.y);
     ctx.beginPath(); ctx.arc(px, py, (14 + 46 * p) * u * cfg.cursor, 0, 7);
-    ctx.lineWidth = 4 * u; ctx.strokeStyle = `rgba(255,255,255,${1 - p})`; ctx.stroke();
+    ctx.lineWidth = 4 * u; ctx.strokeStyle = `rgba(255,70,70,${1 - p})`; ctx.stroke();
   }
   const [px, py] = map(mx, my);
   drawCursor(px, py, cfg.cursor * 1.6 * u * (1 + (1 / fw - 1) * .35));
