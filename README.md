@@ -6,7 +6,7 @@
 ![electron](https://img.shields.io/badge/Electron-33-47848f)
 ![license](https://img.shields.io/badge/license-MIT-green)
 
-> **状态：早期版本（1.0.0）。** 核心流程可用，但仍有已知限制，见[已知限制](#已知限制)。
+> **状态：早期版本（1.0.4）。** 核心流程可用，但仍有已知限制，见[已知限制](#已知限制)。
 
 ## 功能
 
