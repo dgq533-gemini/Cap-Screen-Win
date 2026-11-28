@@ -26,7 +26,7 @@ api.onError(msg => { $('#rec').disabled = false; if (msg) toast(msg); });
 $('#cd').value = localStorage.getItem('cd') || '3';
 
 // ---------- 自定义快捷键 ----------
-let hotkey = localStorage.getItem('hotkey') || 'Control+Shift+R';
+let hotkey = localStorage.getItem('hotkey') || 'Control+Shift+Z';
 const showHotkey = () => { $('#hk').value = hotkey.replace('Control', 'Ctrl'); };
 showHotkey();
 api.setHotkey(hotkey);
