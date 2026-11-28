@@ -58,7 +58,7 @@ function onWinLine(line) {
   if (rec) rec.events.push({ t: Date.now(), k: 'w', id: p[0], r: rect });
 }
 
-let win, hotkey = 'Control+Shift+R', rec = null, hookStarted = false;
+let win, hotkey = 'Control+Shift+Z', rec = null, hookStarted = false;
 
 app.whenReady().then(() => {
   win = new BrowserWindow({
